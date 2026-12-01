@@ -35,3 +35,4 @@ google-services.json
 
 # Scratch / working notes for the SDD workflow (not project deliverables)
 .superpowers/
+.vibelab/
