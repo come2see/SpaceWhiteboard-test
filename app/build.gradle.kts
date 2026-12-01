@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "tech.illusion.spacewhiteboard"
+        applicationId = "com.come2see.vibelab.whiteboard"
         minSdk = 35
         targetSdk = 35
         versionCode = 2
